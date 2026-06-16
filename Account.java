@@ -1,0 +1,30 @@
+// Class 1 — Stores account details and balance
+
+public class Account {
+
+    private String userId;
+    private String pin;
+    private double balance;
+
+    public Account(String userId, String pin, double balance) {
+        this.userId  = userId;
+        this.pin     = pin;
+        this.balance = balance;
+    }
+
+    public String getUserId()  { return userId; }
+    public String getPin()     { return pin; }
+    public double getBalance() { return balance; }
+
+    public void deposit(double amount) {
+        balance += amount;
+    }
+
+    public void withdraw(double amount) {
+        balance -= amount;
+    }
+
+    public boolean validatePin(String enteredPin) {
+        return this.pin.equals(enteredPin);
+    }
+}
